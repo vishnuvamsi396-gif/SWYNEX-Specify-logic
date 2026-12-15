@@ -8,7 +8,7 @@ This repository completes SWYNEX Curriculum V2, Task 01. The input data is expli
 - `results/validation-results.csv` - three validation cases with expected and observed results.
 - `evidence/validation-log.txt` - reproducible validation details and outcomes.
 - `docs/assumptions-and-method.md` - logic interpretation, clock/reset assumptions, workflow, and limits.
-- `inputs/original/` - unchanged copies of all supplied CSV and PDF files.
+- `inputs/original/` - unchanged copies of the supplied CSV source files. The reference PDFs remain in the local working copy.
 - `src/build_outputs.py` - standard-library Python script that recreates the derived files.
 
 ## Rule inferred from the supplied examples
