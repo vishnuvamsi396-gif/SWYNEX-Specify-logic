@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: T08 (0,1,1,1)",accepted; derived_output=1,accepted; derived_output=1,PASS,evidence/validation-log.txt#T01
+T02,Missing input: input_a is empty,reject; no output,reject; no output,PASS,evidence/validation-log.txt#T02
+T03,Constraint violation: reset=2,reject; no output,reject; no output,PASS,evidence/validation-log.txt#T03
+
