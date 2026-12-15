@@ -8,7 +8,7 @@ This repository completes SWYNEX Curriculum V2, Task 01. The input data is expli
 - `results/validation-results.csv` - three validation cases with expected and observed results.
 - `evidence/validation-log.txt` - reproducible validation details and outcomes.
 - `docs/assumptions-and-method.md` - logic interpretation, clock/reset assumptions, workflow, and limits.
-- `inputs/original/` - unchanged copies of the supplied CSV source files. The reference PDFs remain in the local working copy.
+- `inputs/original/` - unchanged copies of all supplied CSV and PDF files.
 - `src/build_outputs.py` - standard-library Python script that recreates the derived files.
 
 ## Rule inferred from the supplied examples
@@ -31,7 +31,7 @@ The script reads only `inputs/original/practice-data.csv` and rewrites the three
 
 ## Review and submission
 
-Open the truth table and validation results in any spreadsheet editor or text editor. Review the assumptions and evidence before submission. The task portal screenshot requests a project link and a public explanation link (LinkedIn preferred, Google Drive accepted where there is no LinkedIn account). This local repository does not create or publish either link; enter the hosted repository URL and explanation URL in the portal after publishing them.
+Open the truth table and validation results in any spreadsheet editor or text editor. Review the assumptions and evidence before submission. The task portal screenshot requests a project link and a public explanation link (LinkedIn preferred, Google Drive accepted where there is no LinkedIn account). The hosted repository link is ready. The task portal also asks for a public explanation link: publish a short LinkedIn post (or use a shareable Google Drive explanation if you do not have LinkedIn) and add both links in the portal.
 
 ## Directory map
 
@@ -42,4 +42,5 @@ evidence/         generated validation log
 docs/             assumptions and workflow
 src/              reproducible generation script
 ```
+
 
